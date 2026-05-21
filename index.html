@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Panadería Dulce Aroma</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <style>
+        body {
+            background: #f8f9fa;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            color: #3d1f1f;
+        }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero py-5 mb-4">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold">Panadería Dulce Aroma</h1>
+            <p class="lead mb-4">Delicias artesanales hechas con amor y los mejores ingredientes.</p>
+            <a href="#precios" class="btn btn-dark btn-lg">Ver tabla de precios</a>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <section class="row align-items-center g-4 mb-5">
+            <div class="col-lg-6">
+                <img src="img/bread.jpg" class="img-fluid rounded shadow-sm" alt="Panadería artesanal">
+            </div>
+            <div class="col-lg-6">
+                <h2>Un negocio local con sabor auténtico</h2>
+                <p>En Dulce Aroma elaboramos panes, pasteles y postres para llevar o para eventos especiales. Calidad
+                    garantizada, recetas tradicionales y servicio cercano.</p>
+                <div class="row gy-3">
+                    <div class="col-12">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div
+                                class="feature-icon bg-white rounded-circle d-flex align-items-center justify-content-center shadow-sm">
+                                🥖</div>
+                            <div>
+                                <h5>Productos frescos</h5>
+                                <p class="mb-0">Horneado diariamente con ingredientes seleccionados.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div
+                                class="feature-icon bg-white rounded-circle d-flex align-items-center justify-content-center shadow-sm">
+                                🎂</div>
+                            <div>
+                                <h5>Pedidos personalizados</h5>
+                                <p class="mb-0">Tortas y pasteles adaptados a tu evento y estilo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabla de precios -->
+        <h3>Nuestros productos</h3>
+        
+        <table class="table table-bordered text-center align-middle">
+        <thead class="table-danger">
+            <tr>
+                <th>Código</th>
+                <th>Nombre</th>
+                <th>Marca</th>
+                <th>Precio</th>
+            </tr> 
+        </thead>
+       
+        <tbody>
+            <tr>
+                <td class="table-info">2000</td>
+                <td>Pan de yema</td>
+                <td>Santa eduvigis</td>
+                <td>$4.50</td>
+            </tr>
+
+            <tr>
+                <td class="table-success">2001</td>
+                <td>Peperecha</td>
+                <td>Santa eduvigis</td>
+                <td>$2.50</td>
+            </tr>
+
+            <tr>
+                <td class="table-info">2003</td>
+                <td>Semita alta</td>
+                <td>Santa eduvigis</td>
+                <td>$3.50</td>
+            </tr>
+
+            <tr>
+                <td class="table-success">2004</td>
+                <td>Semita</td>
+                <td>Santa eduvigis</td>
+                <td>$1.75</td>
+            </tr>
+
+            <tr>
+                <td colspan="4">Productos internacionales</td>
+            </tr>
+
+            <tr>
+                <td>2005</td>
+                <td>Alfajor</td>
+                <td>Santa eduvigis</td>
+                <td rowspan="2">$0.75</td>
+            </tr>
+
+            <tr>
+                <td>2006</td>
+                <td>Muffin</td>
+                <td>Santa eduvigis</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Ejercicio 1: Cree un apartado llamado "Equipo panadero", luego cree una tabla con la informacion de su equipo expo incluyendole a usted, debe tener las siguientes columnas: codigo, nombre, apellido, rol, seccion academica -->
+
+    <h3>Nuestro equipo panadero</h3>
+
+    <table class="table table-bordered text-center align-middle">
+        <thead class="table-danger">
+            <th>Codigo</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Rol</th>
+            <th>Seccion academica</th>
+        </tread>
+
+        <tbody>
+            <tr>
+                <td>20240109</td>
+                <td>Edgar Alfredo </td>
+                <td>Gómez González</td>
+                <td>Coordinador</td>
+                <td>A5</td>
+            </tr>
+                
+            <tr>
+                <td>20250443</td>
+                <td>Ángel Ricardo</td>
+                <td>Ramos Chicas</td>
+                <td>Sub Coordinador</td>
+                <td>A5</td>
+            </tr>
+
+            <tr>
+                <td>20220485</td>
+                <td>Rocio Elizabeth</td>
+                <td>Alfaro Durán</td>
+                <td>Secretaria</td>
+                <td>A3</td>
+            </tr>
+            
+            <tr>
+                <td>20250588</td>
+                <td>Lenin Marcelo</td>
+                <td>Mata Hernández</td>
+                <td>Tesorero</td>
+                <td>A4</td>
+            </tr>
+                <td>20240254</td>
+                <td>Odalis Mazziel</td>
+                <td>Garcia Aviles</td>
+                <td>Vocal 1</td>
+                <td>A3</td>
+            <tr>
+                <td>20240509</td>
+                <td>Ángel Esteban</td>
+                <td>Pérez Beltrán</td>
+                <td>Vocal 2</td>
+                <td>A3</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Cree un apartado llamado "Horarios de atención". Cree una tabla con su horario de clases. Debe usar rowspan para recesos y buenos dias, y colspan para clases iguales seguidas -->
+
+    <table class="table table-bordered text-center align-middle">
+        <thead>
+            <th colspan="6" class="text-center table-info">
+                2° A3
+            </th>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Hora</td>
+                <td>Lunes</td>
+                <td>Martes</td>
+                <td>Miercoles</td>
+                <td>Jueves</td>
+                <td>Viernes</td>
+            </tr>
+            
+            <tr>
+                <td>7:00 / 7:15</td>
+                <td colspan="5" class="text-center">Buenos dias</td>
+            </tr>
+
+            <tr>
+                <td>7:15 / 7:50</td>
+                <td rowspan="2" class="table-success">Ciencias</td>
+                <td rowspan="2">Ingles</td>
+                <td rowspan="2" class="table-danger">Matemáticas</td>
+                <td>Hora Pastoral</td>
+                <td rowspan="2">Ingles</td>
+            </tr>
+
+            <tr>
+                <td>7:50 / 8:25</td>
+                <td>Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>8:25 / 8:50</td>
+                <td colspan="5" class="text-center table-light">Receso</td>
+            </tr>
+
+            <tr>
+                <td>8:50 / 9:25</td>
+                <td rowspan="2" class="table-warning">Lenguaje</td>
+                <td rowspan="2" class="table-info">Estudios Sociales</td>
+                <td class="table-danger">Matemáticas</td>
+                <td rowspan="2">Jornada Técnica</td>
+                <td class="table-success">Ciencias</td>
+            </tr>
+
+            <tr>
+                <td>9:25 / 10:00</td>
+                <td class="table-warning">Lenguaje</td>
+                <td>Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>10:15 / 10:50</td>
+                <td rowspan="2" class="table-info">Estudios Sociales</td>
+                <td rowspan="2" class="table-danger">Matemáticas</td>
+                <td rowspan="2" class="table-warning">Lenguaje</td>
+                <td rowspan="2">Jornada Técnica</td>
+                <td rowspan="2">Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>10:50 / 11:25</td>
+            </tr>
+
+            <tr>
+                <td>11:25 / 11:40</td>
+                <td colspan="5" class="text-center table-light">Receso</td>
+            </tr>
+
+            <tr>
+                <td>11:40 / 12:15</td>
+                <td class="table-danger">Matemáticas</td>
+                <td>Formación Cristiana</td>
+                <td class="table-info">Estudios Sociales</td>
+                <td>Jornada Técnica</td>
+                <td>Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>12:15 / 1:10</td>
+                <td colspan="5" class="text-center">Mediodia</td>
+            </tr>
+
+            <tr>
+                <td>1:10 / 1:45</td>
+                <td rowspan="2">Educación Fisica</td>
+                <td>Formación Cristiana</td>
+                <td></td>
+                <td rowspan="2">Jornada Técnica</td>
+                <td rowspan="2">Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>1:45 / 2:20</td>
+                <td class="table-success">Ciencias</td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>2:20 / 2:35</td>
+                <td colspan="5" class="text-center table-light">Receso</td>
+            </tr>
+
+            <tr>
+                <td>2:35 / 3:45</td>
+                <td rowspan="2">Orientacion Para la Vida</td>
+                <td rowspan="2" class="table-success">Ciencias</td>
+                <td></td>
+                <td rowspan="2">Jornada Técnica</td>
+                <td rowspan="2">Jornada Técnica</td>
+            </tr>
+
+            <tr>
+                <td>2:35 / 3:45</td>
+                <td></td>
+            </tr>
+
+           
+        </tbody>
+     </table>
+
+        <section class="row text-center g-4">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Compra Local</h5>
+                        <p class="card-text">Apoya un comercio de barrio con ingredientes frescos y atención
+                            personalizada.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Entrega rápida</h5>
+                        <p class="card-text">Pedidos listos para recoger o entregar en tu comunidad.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Sabor casero</h5>
+                        <p class="card-text">Recetas clásicas con ese toque que recuerda a casa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-1">Panadería Dulce Aroma · Calle Principal 123 · Tel: 555-1234</p>
+            <small>Abierto todos los días de 7:00 a 20:00</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
